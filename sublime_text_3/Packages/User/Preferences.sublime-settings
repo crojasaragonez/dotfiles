@@ -11,11 +11,11 @@
 		"node_modules",
 		"vendor"
 	],
-	"font_size": 14,
+	"font_size": 15,
 	"highlight_modified_tabs": true,
 	"ignored_packages":
 	[
-		"Vintage"
+		"Vintage",
 	],
 	"margin": 2,
 	"original_color_scheme": "Packages/User/Color Highlighter/themes/Monokai.tmTheme",
@@ -25,5 +25,6 @@
 		120
 	],
 	"tab_size": 2,
-	"translate_tabs_to_spaces": true
+	"translate_tabs_to_spaces": true,
+	"index_files": true,
 }

@@ -7,3 +7,8 @@
         editor = vim
 [pull]
 	rebase = false
+[init]
+	defaultBranch = main
+# configuración propia de esta máquina (sin versionar)
+[include]
+	path = ~/.gitconfig.local
